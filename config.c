@@ -16,7 +16,7 @@ void load_font(struct nk_context *ctx) {
   {
     struct nk_font_atlas *atlas = nk_sdl_font_stash_begin(ctx);
     font = nk_font_atlas_add_from_file(
-        atlas, "../assets/IosevkaTermNerdFont-Regular.ttf", 16, NULL);
+        atlas, "../assets/IosevkaTermNerdFont-Regular.ttf", 20, NULL);
     nk_sdl_font_stash_end(ctx);
   }
   if (font)

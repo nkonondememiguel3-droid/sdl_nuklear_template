@@ -5,5 +5,6 @@
 struct nk_context;
 
 bool hello_world(struct nk_context *ctx);
+bool example(struct nk_context *ctx);
 
 #endif // !widget_h

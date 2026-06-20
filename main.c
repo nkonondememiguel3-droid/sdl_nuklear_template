@@ -52,7 +52,7 @@ int main(int argc, char *argv[]) {
   load_font(ctx);
 
   SDL_Event event;
-  bool show_template = true;
+  bool show_template = true, show_example = true;
 
   while (app.is_running) {
     nk_input_begin(ctx);
@@ -68,6 +68,8 @@ int main(int argc, char *argv[]) {
 
     if (show_template)
       show_template = hello_world(ctx);
+    if (show_example)
+      show_example = example(ctx);
 
     // render
     SDL_SetRenderDrawColor(app.renderer, 250, 250, 250, 250);
